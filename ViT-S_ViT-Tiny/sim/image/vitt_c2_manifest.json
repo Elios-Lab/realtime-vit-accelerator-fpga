@@ -1,0 +1,2167 @@
+{
+ "format": "WLE2 engine_e ViT-B system image",
+ "C": 2,
+ "vectors": "rtl_vec_vitt_gf",
+ "sections": [
+  {
+   "name": "PE_wpe_w0",
+   "id": 1,
+   "layer": 0,
+   "stage": 14,
+   "offset": 5504,
+   "bytes": 73728,
+   "aux0": 2304,
+   "aux1": 4608
+  },
+  {
+   "name": "PE_wpe_w1",
+   "id": 2,
+   "layer": 0,
+   "stage": 14,
+   "offset": 79232,
+   "bytes": 73728,
+   "aux0": 2304,
+   "aux1": 4608
+  },
+  {
+   "name": "L00_segA_kvq_w0",
+   "id": 1,
+   "layer": 0,
+   "stage": 0,
+   "offset": 152960,
+   "bytes": 55296,
+   "aux0": 1728,
+   "aux1": 3456
+  },
+  {
+   "name": "L00_segA_kvq_w1",
+   "id": 2,
+   "layer": 0,
+   "stage": 0,
+   "offset": 208256,
+   "bytes": 55296,
+   "aux0": 1728,
+   "aux1": 3456
+  },
+  {
+   "name": "L00_segB_wo_w1_w2_w0",
+   "id": 1,
+   "layer": 0,
+   "stage": 1,
+   "offset": 263552,
+   "bytes": 165888,
+   "aux0": 5184,
+   "aux1": 10368
+  },
+  {
+   "name": "L00_segB_wo_w1_w2_w1",
+   "id": 2,
+   "layer": 0,
+   "stage": 1,
+   "offset": 429440,
+   "bytes": 165888,
+   "aux0": 5184,
+   "aux1": 10368
+  },
+  {
+   "name": "L01_segA_kvq_w0",
+   "id": 1,
+   "layer": 1,
+   "stage": 0,
+   "offset": 595328,
+   "bytes": 55296,
+   "aux0": 1728,
+   "aux1": 3456
+  },
+  {
+   "name": "L01_segA_kvq_w1",
+   "id": 2,
+   "layer": 1,
+   "stage": 0,
+   "offset": 650624,
+   "bytes": 55296,
+   "aux0": 1728,
+   "aux1": 3456
+  },
+  {
+   "name": "L01_segB_wo_w1_w2_w0",
+   "id": 1,
+   "layer": 1,
+   "stage": 1,
+   "offset": 705920,
+   "bytes": 165888,
+   "aux0": 5184,
+   "aux1": 10368
+  },
+  {
+   "name": "L01_segB_wo_w1_w2_w1",
+   "id": 2,
+   "layer": 1,
+   "stage": 1,
+   "offset": 871808,
+   "bytes": 165888,
+   "aux0": 5184,
+   "aux1": 10368
+  },
+  {
+   "name": "L02_segA_kvq_w0",
+   "id": 1,
+   "layer": 2,
+   "stage": 0,
+   "offset": 1037696,
+   "bytes": 55296,
+   "aux0": 1728,
+   "aux1": 3456
+  },
+  {
+   "name": "L02_segA_kvq_w1",
+   "id": 2,
+   "layer": 2,
+   "stage": 0,
+   "offset": 1092992,
+   "bytes": 55296,
+   "aux0": 1728,
+   "aux1": 3456
+  },
+  {
+   "name": "L02_segB_wo_w1_w2_w0",
+   "id": 1,
+   "layer": 2,
+   "stage": 1,
+   "offset": 1148288,
+   "bytes": 165888,
+   "aux0": 5184,
+   "aux1": 10368
+  },
+  {
+   "name": "L02_segB_wo_w1_w2_w1",
+   "id": 2,
+   "layer": 2,
+   "stage": 1,
+   "offset": 1314176,
+   "bytes": 165888,
+   "aux0": 5184,
+   "aux1": 10368
+  },
+  {
+   "name": "L03_segA_kvq_w0",
+   "id": 1,
+   "layer": 3,
+   "stage": 0,
+   "offset": 1480064,
+   "bytes": 55296,
+   "aux0": 1728,
+   "aux1": 3456
+  },
+  {
+   "name": "L03_segA_kvq_w1",
+   "id": 2,
+   "layer": 3,
+   "stage": 0,
+   "offset": 1535360,
+   "bytes": 55296,
+   "aux0": 1728,
+   "aux1": 3456
+  },
+  {
+   "name": "L03_segB_wo_w1_w2_w0",
+   "id": 1,
+   "layer": 3,
+   "stage": 1,
+   "offset": 1590656,
+   "bytes": 165888,
+   "aux0": 5184,
+   "aux1": 10368
+  },
+  {
+   "name": "L03_segB_wo_w1_w2_w1",
+   "id": 2,
+   "layer": 3,
+   "stage": 1,
+   "offset": 1756544,
+   "bytes": 165888,
+   "aux0": 5184,
+   "aux1": 10368
+  },
+  {
+   "name": "L04_segA_kvq_w0",
+   "id": 1,
+   "layer": 4,
+   "stage": 0,
+   "offset": 1922432,
+   "bytes": 55296,
+   "aux0": 1728,
+   "aux1": 3456
+  },
+  {
+   "name": "L04_segA_kvq_w1",
+   "id": 2,
+   "layer": 4,
+   "stage": 0,
+   "offset": 1977728,
+   "bytes": 55296,
+   "aux0": 1728,
+   "aux1": 3456
+  },
+  {
+   "name": "L04_segB_wo_w1_w2_w0",
+   "id": 1,
+   "layer": 4,
+   "stage": 1,
+   "offset": 2033024,
+   "bytes": 165888,
+   "aux0": 5184,
+   "aux1": 10368
+  },
+  {
+   "name": "L04_segB_wo_w1_w2_w1",
+   "id": 2,
+   "layer": 4,
+   "stage": 1,
+   "offset": 2198912,
+   "bytes": 165888,
+   "aux0": 5184,
+   "aux1": 10368
+  },
+  {
+   "name": "L05_segA_kvq_w0",
+   "id": 1,
+   "layer": 5,
+   "stage": 0,
+   "offset": 2364800,
+   "bytes": 55296,
+   "aux0": 1728,
+   "aux1": 3456
+  },
+  {
+   "name": "L05_segA_kvq_w1",
+   "id": 2,
+   "layer": 5,
+   "stage": 0,
+   "offset": 2420096,
+   "bytes": 55296,
+   "aux0": 1728,
+   "aux1": 3456
+  },
+  {
+   "name": "L05_segB_wo_w1_w2_w0",
+   "id": 1,
+   "layer": 5,
+   "stage": 1,
+   "offset": 2475392,
+   "bytes": 165888,
+   "aux0": 5184,
+   "aux1": 10368
+  },
+  {
+   "name": "L05_segB_wo_w1_w2_w1",
+   "id": 2,
+   "layer": 5,
+   "stage": 1,
+   "offset": 2641280,
+   "bytes": 165888,
+   "aux0": 5184,
+   "aux1": 10368
+  },
+  {
+   "name": "L06_segA_kvq_w0",
+   "id": 1,
+   "layer": 6,
+   "stage": 0,
+   "offset": 2807168,
+   "bytes": 55296,
+   "aux0": 1728,
+   "aux1": 3456
+  },
+  {
+   "name": "L06_segA_kvq_w1",
+   "id": 2,
+   "layer": 6,
+   "stage": 0,
+   "offset": 2862464,
+   "bytes": 55296,
+   "aux0": 1728,
+   "aux1": 3456
+  },
+  {
+   "name": "L06_segB_wo_w1_w2_w0",
+   "id": 1,
+   "layer": 6,
+   "stage": 1,
+   "offset": 2917760,
+   "bytes": 165888,
+   "aux0": 5184,
+   "aux1": 10368
+  },
+  {
+   "name": "L06_segB_wo_w1_w2_w1",
+   "id": 2,
+   "layer": 6,
+   "stage": 1,
+   "offset": 3083648,
+   "bytes": 165888,
+   "aux0": 5184,
+   "aux1": 10368
+  },
+  {
+   "name": "L07_segA_kvq_w0",
+   "id": 1,
+   "layer": 7,
+   "stage": 0,
+   "offset": 3249536,
+   "bytes": 55296,
+   "aux0": 1728,
+   "aux1": 3456
+  },
+  {
+   "name": "L07_segA_kvq_w1",
+   "id": 2,
+   "layer": 7,
+   "stage": 0,
+   "offset": 3304832,
+   "bytes": 55296,
+   "aux0": 1728,
+   "aux1": 3456
+  },
+  {
+   "name": "L07_segB_wo_w1_w2_w0",
+   "id": 1,
+   "layer": 7,
+   "stage": 1,
+   "offset": 3360128,
+   "bytes": 165888,
+   "aux0": 5184,
+   "aux1": 10368
+  },
+  {
+   "name": "L07_segB_wo_w1_w2_w1",
+   "id": 2,
+   "layer": 7,
+   "stage": 1,
+   "offset": 3526016,
+   "bytes": 165888,
+   "aux0": 5184,
+   "aux1": 10368
+  },
+  {
+   "name": "L08_segA_kvq_w0",
+   "id": 1,
+   "layer": 8,
+   "stage": 0,
+   "offset": 3691904,
+   "bytes": 55296,
+   "aux0": 1728,
+   "aux1": 3456
+  },
+  {
+   "name": "L08_segA_kvq_w1",
+   "id": 2,
+   "layer": 8,
+   "stage": 0,
+   "offset": 3747200,
+   "bytes": 55296,
+   "aux0": 1728,
+   "aux1": 3456
+  },
+  {
+   "name": "L08_segB_wo_w1_w2_w0",
+   "id": 1,
+   "layer": 8,
+   "stage": 1,
+   "offset": 3802496,
+   "bytes": 165888,
+   "aux0": 5184,
+   "aux1": 10368
+  },
+  {
+   "name": "L08_segB_wo_w1_w2_w1",
+   "id": 2,
+   "layer": 8,
+   "stage": 1,
+   "offset": 3968384,
+   "bytes": 165888,
+   "aux0": 5184,
+   "aux1": 10368
+  },
+  {
+   "name": "L09_segA_kvq_w0",
+   "id": 1,
+   "layer": 9,
+   "stage": 0,
+   "offset": 4134272,
+   "bytes": 55296,
+   "aux0": 1728,
+   "aux1": 3456
+  },
+  {
+   "name": "L09_segA_kvq_w1",
+   "id": 2,
+   "layer": 9,
+   "stage": 0,
+   "offset": 4189568,
+   "bytes": 55296,
+   "aux0": 1728,
+   "aux1": 3456
+  },
+  {
+   "name": "L09_segB_wo_w1_w2_w0",
+   "id": 1,
+   "layer": 9,
+   "stage": 1,
+   "offset": 4244864,
+   "bytes": 165888,
+   "aux0": 5184,
+   "aux1": 10368
+  },
+  {
+   "name": "L09_segB_wo_w1_w2_w1",
+   "id": 2,
+   "layer": 9,
+   "stage": 1,
+   "offset": 4410752,
+   "bytes": 165888,
+   "aux0": 5184,
+   "aux1": 10368
+  },
+  {
+   "name": "L10_segA_kvq_w0",
+   "id": 1,
+   "layer": 10,
+   "stage": 0,
+   "offset": 4576640,
+   "bytes": 55296,
+   "aux0": 1728,
+   "aux1": 3456
+  },
+  {
+   "name": "L10_segA_kvq_w1",
+   "id": 2,
+   "layer": 10,
+   "stage": 0,
+   "offset": 4631936,
+   "bytes": 55296,
+   "aux0": 1728,
+   "aux1": 3456
+  },
+  {
+   "name": "L10_segB_wo_w1_w2_w0",
+   "id": 1,
+   "layer": 10,
+   "stage": 1,
+   "offset": 4687232,
+   "bytes": 165888,
+   "aux0": 5184,
+   "aux1": 10368
+  },
+  {
+   "name": "L10_segB_wo_w1_w2_w1",
+   "id": 2,
+   "layer": 10,
+   "stage": 1,
+   "offset": 4853120,
+   "bytes": 165888,
+   "aux0": 5184,
+   "aux1": 10368
+  },
+  {
+   "name": "L11_segA_kvq_w0",
+   "id": 1,
+   "layer": 11,
+   "stage": 0,
+   "offset": 5019008,
+   "bytes": 55296,
+   "aux0": 1728,
+   "aux1": 3456
+  },
+  {
+   "name": "L11_segA_kvq_w1",
+   "id": 2,
+   "layer": 11,
+   "stage": 0,
+   "offset": 5074304,
+   "bytes": 55296,
+   "aux0": 1728,
+   "aux1": 3456
+  },
+  {
+   "name": "L11_segB_wo_w1_w2_w0",
+   "id": 1,
+   "layer": 11,
+   "stage": 1,
+   "offset": 5129600,
+   "bytes": 165888,
+   "aux0": 5184,
+   "aux1": 10368
+  },
+  {
+   "name": "L11_segB_wo_w1_w2_w1",
+   "id": 2,
+   "layer": 11,
+   "stage": 1,
+   "offset": 5295488,
+   "bytes": 165888,
+   "aux0": 5184,
+   "aux1": 10368
+  },
+  {
+   "name": "HEAD_whead_w0",
+   "id": 1,
+   "layer": 0,
+   "stage": 15,
+   "offset": 5461376,
+   "bytes": 98304,
+   "aux0": 3072,
+   "aux1": 6144
+  },
+  {
+   "name": "HEAD_whead_w1",
+   "id": 2,
+   "layer": 0,
+   "stage": 15,
+   "offset": 5559680,
+   "bytes": 98304,
+   "aux0": 3072,
+   "aux1": 6144
+  },
+  {
+   "name": "L00_prm_wq",
+   "id": 3,
+   "layer": 0,
+   "stage": 1,
+   "offset": 5657984,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L00_prm_wk",
+   "id": 3,
+   "layer": 0,
+   "stage": 2,
+   "offset": 5659584,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L00_prm_wv",
+   "id": 3,
+   "layer": 0,
+   "stage": 3,
+   "offset": 5661184,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L00_prm_wo",
+   "id": 3,
+   "layer": 0,
+   "stage": 7,
+   "offset": 5662784,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L00_prm_w1",
+   "id": 3,
+   "layer": 0,
+   "stage": 10,
+   "offset": 5664384,
+   "bytes": 6160,
+   "aux0": 768,
+   "aux1": 0
+  },
+  {
+   "name": "L00_prm_w2",
+   "id": 3,
+   "layer": 0,
+   "stage": 12,
+   "offset": 5670592,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L01_prm_wq",
+   "id": 3,
+   "layer": 1,
+   "stage": 1,
+   "offset": 5672192,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L01_prm_wk",
+   "id": 3,
+   "layer": 1,
+   "stage": 2,
+   "offset": 5673792,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L01_prm_wv",
+   "id": 3,
+   "layer": 1,
+   "stage": 3,
+   "offset": 5675392,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L01_prm_wo",
+   "id": 3,
+   "layer": 1,
+   "stage": 7,
+   "offset": 5676992,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L01_prm_w1",
+   "id": 3,
+   "layer": 1,
+   "stage": 10,
+   "offset": 5678592,
+   "bytes": 6160,
+   "aux0": 768,
+   "aux1": 0
+  },
+  {
+   "name": "L01_prm_w2",
+   "id": 3,
+   "layer": 1,
+   "stage": 12,
+   "offset": 5684800,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L02_prm_wq",
+   "id": 3,
+   "layer": 2,
+   "stage": 1,
+   "offset": 5686400,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L02_prm_wk",
+   "id": 3,
+   "layer": 2,
+   "stage": 2,
+   "offset": 5688000,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L02_prm_wv",
+   "id": 3,
+   "layer": 2,
+   "stage": 3,
+   "offset": 5689600,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L02_prm_wo",
+   "id": 3,
+   "layer": 2,
+   "stage": 7,
+   "offset": 5691200,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L02_prm_w1",
+   "id": 3,
+   "layer": 2,
+   "stage": 10,
+   "offset": 5692800,
+   "bytes": 6160,
+   "aux0": 768,
+   "aux1": 0
+  },
+  {
+   "name": "L02_prm_w2",
+   "id": 3,
+   "layer": 2,
+   "stage": 12,
+   "offset": 5699008,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L03_prm_wq",
+   "id": 3,
+   "layer": 3,
+   "stage": 1,
+   "offset": 5700608,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L03_prm_wk",
+   "id": 3,
+   "layer": 3,
+   "stage": 2,
+   "offset": 5702208,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L03_prm_wv",
+   "id": 3,
+   "layer": 3,
+   "stage": 3,
+   "offset": 5703808,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L03_prm_wo",
+   "id": 3,
+   "layer": 3,
+   "stage": 7,
+   "offset": 5705408,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L03_prm_w1",
+   "id": 3,
+   "layer": 3,
+   "stage": 10,
+   "offset": 5707008,
+   "bytes": 6160,
+   "aux0": 768,
+   "aux1": 0
+  },
+  {
+   "name": "L03_prm_w2",
+   "id": 3,
+   "layer": 3,
+   "stage": 12,
+   "offset": 5713216,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L04_prm_wq",
+   "id": 3,
+   "layer": 4,
+   "stage": 1,
+   "offset": 5714816,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L04_prm_wk",
+   "id": 3,
+   "layer": 4,
+   "stage": 2,
+   "offset": 5716416,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L04_prm_wv",
+   "id": 3,
+   "layer": 4,
+   "stage": 3,
+   "offset": 5718016,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L04_prm_wo",
+   "id": 3,
+   "layer": 4,
+   "stage": 7,
+   "offset": 5719616,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L04_prm_w1",
+   "id": 3,
+   "layer": 4,
+   "stage": 10,
+   "offset": 5721216,
+   "bytes": 6160,
+   "aux0": 768,
+   "aux1": 0
+  },
+  {
+   "name": "L04_prm_w2",
+   "id": 3,
+   "layer": 4,
+   "stage": 12,
+   "offset": 5727424,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L05_prm_wq",
+   "id": 3,
+   "layer": 5,
+   "stage": 1,
+   "offset": 5729024,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L05_prm_wk",
+   "id": 3,
+   "layer": 5,
+   "stage": 2,
+   "offset": 5730624,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L05_prm_wv",
+   "id": 3,
+   "layer": 5,
+   "stage": 3,
+   "offset": 5732224,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L05_prm_wo",
+   "id": 3,
+   "layer": 5,
+   "stage": 7,
+   "offset": 5733824,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L05_prm_w1",
+   "id": 3,
+   "layer": 5,
+   "stage": 10,
+   "offset": 5735424,
+   "bytes": 6160,
+   "aux0": 768,
+   "aux1": 0
+  },
+  {
+   "name": "L05_prm_w2",
+   "id": 3,
+   "layer": 5,
+   "stage": 12,
+   "offset": 5741632,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L06_prm_wq",
+   "id": 3,
+   "layer": 6,
+   "stage": 1,
+   "offset": 5743232,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L06_prm_wk",
+   "id": 3,
+   "layer": 6,
+   "stage": 2,
+   "offset": 5744832,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L06_prm_wv",
+   "id": 3,
+   "layer": 6,
+   "stage": 3,
+   "offset": 5746432,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L06_prm_wo",
+   "id": 3,
+   "layer": 6,
+   "stage": 7,
+   "offset": 5748032,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L06_prm_w1",
+   "id": 3,
+   "layer": 6,
+   "stage": 10,
+   "offset": 5749632,
+   "bytes": 6160,
+   "aux0": 768,
+   "aux1": 0
+  },
+  {
+   "name": "L06_prm_w2",
+   "id": 3,
+   "layer": 6,
+   "stage": 12,
+   "offset": 5755840,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L07_prm_wq",
+   "id": 3,
+   "layer": 7,
+   "stage": 1,
+   "offset": 5757440,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L07_prm_wk",
+   "id": 3,
+   "layer": 7,
+   "stage": 2,
+   "offset": 5759040,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L07_prm_wv",
+   "id": 3,
+   "layer": 7,
+   "stage": 3,
+   "offset": 5760640,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L07_prm_wo",
+   "id": 3,
+   "layer": 7,
+   "stage": 7,
+   "offset": 5762240,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L07_prm_w1",
+   "id": 3,
+   "layer": 7,
+   "stage": 10,
+   "offset": 5763840,
+   "bytes": 6160,
+   "aux0": 768,
+   "aux1": 0
+  },
+  {
+   "name": "L07_prm_w2",
+   "id": 3,
+   "layer": 7,
+   "stage": 12,
+   "offset": 5770048,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L08_prm_wq",
+   "id": 3,
+   "layer": 8,
+   "stage": 1,
+   "offset": 5771648,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L08_prm_wk",
+   "id": 3,
+   "layer": 8,
+   "stage": 2,
+   "offset": 5773248,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L08_prm_wv",
+   "id": 3,
+   "layer": 8,
+   "stage": 3,
+   "offset": 5774848,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L08_prm_wo",
+   "id": 3,
+   "layer": 8,
+   "stage": 7,
+   "offset": 5776448,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L08_prm_w1",
+   "id": 3,
+   "layer": 8,
+   "stage": 10,
+   "offset": 5778048,
+   "bytes": 6160,
+   "aux0": 768,
+   "aux1": 0
+  },
+  {
+   "name": "L08_prm_w2",
+   "id": 3,
+   "layer": 8,
+   "stage": 12,
+   "offset": 5784256,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L09_prm_wq",
+   "id": 3,
+   "layer": 9,
+   "stage": 1,
+   "offset": 5785856,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L09_prm_wk",
+   "id": 3,
+   "layer": 9,
+   "stage": 2,
+   "offset": 5787456,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L09_prm_wv",
+   "id": 3,
+   "layer": 9,
+   "stage": 3,
+   "offset": 5789056,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L09_prm_wo",
+   "id": 3,
+   "layer": 9,
+   "stage": 7,
+   "offset": 5790656,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L09_prm_w1",
+   "id": 3,
+   "layer": 9,
+   "stage": 10,
+   "offset": 5792256,
+   "bytes": 6160,
+   "aux0": 768,
+   "aux1": 0
+  },
+  {
+   "name": "L09_prm_w2",
+   "id": 3,
+   "layer": 9,
+   "stage": 12,
+   "offset": 5798464,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L10_prm_wq",
+   "id": 3,
+   "layer": 10,
+   "stage": 1,
+   "offset": 5800064,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L10_prm_wk",
+   "id": 3,
+   "layer": 10,
+   "stage": 2,
+   "offset": 5801664,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L10_prm_wv",
+   "id": 3,
+   "layer": 10,
+   "stage": 3,
+   "offset": 5803264,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L10_prm_wo",
+   "id": 3,
+   "layer": 10,
+   "stage": 7,
+   "offset": 5804864,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L10_prm_w1",
+   "id": 3,
+   "layer": 10,
+   "stage": 10,
+   "offset": 5806464,
+   "bytes": 6160,
+   "aux0": 768,
+   "aux1": 0
+  },
+  {
+   "name": "L10_prm_w2",
+   "id": 3,
+   "layer": 10,
+   "stage": 12,
+   "offset": 5812672,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L11_prm_wq",
+   "id": 3,
+   "layer": 11,
+   "stage": 1,
+   "offset": 5814272,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L11_prm_wk",
+   "id": 3,
+   "layer": 11,
+   "stage": 2,
+   "offset": 5815872,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L11_prm_wv",
+   "id": 3,
+   "layer": 11,
+   "stage": 3,
+   "offset": 5817472,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L11_prm_wo",
+   "id": 3,
+   "layer": 11,
+   "stage": 7,
+   "offset": 5819072,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L11_prm_w1",
+   "id": 3,
+   "layer": 11,
+   "stage": 10,
+   "offset": 5820672,
+   "bytes": 6160,
+   "aux0": 768,
+   "aux1": 0
+  },
+  {
+   "name": "L11_prm_w2",
+   "id": 3,
+   "layer": 11,
+   "stage": 12,
+   "offset": 5826880,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "prm_wpe",
+   "id": 3,
+   "layer": 0,
+   "stage": 14,
+   "offset": 5828480,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "prm_whead",
+   "id": 3,
+   "layer": 0,
+   "stage": 15,
+   "offset": 5830080,
+   "bytes": 8208,
+   "aux0": 1000,
+   "aux1": 0
+  },
+  {
+   "name": "L00_ln1",
+   "id": 4,
+   "layer": 0,
+   "stage": 1,
+   "offset": 5838336,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L00_ln2",
+   "id": 4,
+   "layer": 0,
+   "stage": 2,
+   "offset": 5839936,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L01_ln1",
+   "id": 4,
+   "layer": 1,
+   "stage": 1,
+   "offset": 5841536,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L01_ln2",
+   "id": 4,
+   "layer": 1,
+   "stage": 2,
+   "offset": 5843136,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L02_ln1",
+   "id": 4,
+   "layer": 2,
+   "stage": 1,
+   "offset": 5844736,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L02_ln2",
+   "id": 4,
+   "layer": 2,
+   "stage": 2,
+   "offset": 5846336,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L03_ln1",
+   "id": 4,
+   "layer": 3,
+   "stage": 1,
+   "offset": 5847936,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L03_ln2",
+   "id": 4,
+   "layer": 3,
+   "stage": 2,
+   "offset": 5849536,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L04_ln1",
+   "id": 4,
+   "layer": 4,
+   "stage": 1,
+   "offset": 5851136,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L04_ln2",
+   "id": 4,
+   "layer": 4,
+   "stage": 2,
+   "offset": 5852736,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L05_ln1",
+   "id": 4,
+   "layer": 5,
+   "stage": 1,
+   "offset": 5854336,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L05_ln2",
+   "id": 4,
+   "layer": 5,
+   "stage": 2,
+   "offset": 5855936,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L06_ln1",
+   "id": 4,
+   "layer": 6,
+   "stage": 1,
+   "offset": 5857536,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L06_ln2",
+   "id": 4,
+   "layer": 6,
+   "stage": 2,
+   "offset": 5859136,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L07_ln1",
+   "id": 4,
+   "layer": 7,
+   "stage": 1,
+   "offset": 5860736,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L07_ln2",
+   "id": 4,
+   "layer": 7,
+   "stage": 2,
+   "offset": 5862336,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L08_ln1",
+   "id": 4,
+   "layer": 8,
+   "stage": 1,
+   "offset": 5863936,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L08_ln2",
+   "id": 4,
+   "layer": 8,
+   "stage": 2,
+   "offset": 5865536,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L09_ln1",
+   "id": 4,
+   "layer": 9,
+   "stage": 1,
+   "offset": 5867136,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L09_ln2",
+   "id": 4,
+   "layer": 9,
+   "stage": 2,
+   "offset": 5868736,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L10_ln1",
+   "id": 4,
+   "layer": 10,
+   "stage": 1,
+   "offset": 5870336,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L10_ln2",
+   "id": 4,
+   "layer": 10,
+   "stage": 2,
+   "offset": 5871936,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L11_ln1",
+   "id": 4,
+   "layer": 11,
+   "stage": 1,
+   "offset": 5873536,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L11_ln2",
+   "id": 4,
+   "layer": 11,
+   "stage": 2,
+   "offset": 5875136,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "lnf",
+   "id": 4,
+   "layer": 0,
+   "stage": 7,
+   "offset": 5876736,
+   "bytes": 1552,
+   "aux0": 192,
+   "aux1": 0
+  },
+  {
+   "name": "L00_alpha",
+   "id": 5,
+   "layer": 0,
+   "stage": 0,
+   "offset": 5878336,
+   "bytes": 208,
+   "aux0": 24,
+   "aux1": 0
+  },
+  {
+   "name": "L01_alpha",
+   "id": 5,
+   "layer": 1,
+   "stage": 0,
+   "offset": 5878592,
+   "bytes": 208,
+   "aux0": 24,
+   "aux1": 0
+  },
+  {
+   "name": "L02_alpha",
+   "id": 5,
+   "layer": 2,
+   "stage": 0,
+   "offset": 5878848,
+   "bytes": 208,
+   "aux0": 24,
+   "aux1": 0
+  },
+  {
+   "name": "L03_alpha",
+   "id": 5,
+   "layer": 3,
+   "stage": 0,
+   "offset": 5879104,
+   "bytes": 208,
+   "aux0": 24,
+   "aux1": 0
+  },
+  {
+   "name": "L04_alpha",
+   "id": 5,
+   "layer": 4,
+   "stage": 0,
+   "offset": 5879360,
+   "bytes": 208,
+   "aux0": 24,
+   "aux1": 0
+  },
+  {
+   "name": "L05_alpha",
+   "id": 5,
+   "layer": 5,
+   "stage": 0,
+   "offset": 5879616,
+   "bytes": 208,
+   "aux0": 24,
+   "aux1": 0
+  },
+  {
+   "name": "L06_alpha",
+   "id": 5,
+   "layer": 6,
+   "stage": 0,
+   "offset": 5879872,
+   "bytes": 208,
+   "aux0": 24,
+   "aux1": 0
+  },
+  {
+   "name": "L07_alpha",
+   "id": 5,
+   "layer": 7,
+   "stage": 0,
+   "offset": 5880128,
+   "bytes": 208,
+   "aux0": 24,
+   "aux1": 0
+  },
+  {
+   "name": "L08_alpha",
+   "id": 5,
+   "layer": 8,
+   "stage": 0,
+   "offset": 5880384,
+   "bytes": 208,
+   "aux0": 24,
+   "aux1": 0
+  },
+  {
+   "name": "L09_alpha",
+   "id": 5,
+   "layer": 9,
+   "stage": 0,
+   "offset": 5880640,
+   "bytes": 208,
+   "aux0": 24,
+   "aux1": 0
+  },
+  {
+   "name": "L10_alpha",
+   "id": 5,
+   "layer": 10,
+   "stage": 0,
+   "offset": 5880896,
+   "bytes": 208,
+   "aux0": 24,
+   "aux1": 0
+  },
+  {
+   "name": "L11_alpha",
+   "id": 5,
+   "layer": 11,
+   "stage": 0,
+   "offset": 5881152,
+   "bytes": 208,
+   "aux0": 24,
+   "aux1": 0
+  },
+  {
+   "name": "gelu_luts",
+   "id": 6,
+   "layer": 0,
+   "stage": 0,
+   "offset": 5881408,
+   "bytes": 3088,
+   "aux0": 384,
+   "aux1": 0
+  },
+  {
+   "name": "front_pos_to_x",
+   "id": 7,
+   "layer": 0,
+   "stage": 0,
+   "offset": 5884544,
+   "bytes": 37840,
+   "aux0": 197,
+   "aux1": 0
+  },
+  {
+   "name": "front_pix",
+   "id": 7,
+   "layer": 0,
+   "stage": 1,
+   "offset": 5922432,
+   "bytes": 151312,
+   "aux0": 197,
+   "aux1": 0
+  },
+  {
+   "name": "front_cls",
+   "id": 7,
+   "layer": 0,
+   "stage": 2,
+   "offset": 6073792,
+   "bytes": 208,
+   "aux0": 1,
+   "aux1": 0
+  },
+  {
+   "name": "g_x_to_x (no-front mode)",
+   "id": 7,
+   "layer": 1,
+   "stage": 0,
+   "offset": 6074048,
+   "bytes": 37840,
+   "aux0": 197,
+   "aux1": 0
+  },
+  {
+   "name": "lcon_csr_words",
+   "id": 8,
+   "layer": 0,
+   "stage": 0,
+   "offset": 6111936,
+   "bytes": 1488,
+   "aux0": 372,
+   "aux1": 0
+  },
+  {
+   "name": "y_gold_L11",
+   "id": 9,
+   "layer": 0,
+   "stage": 0,
+   "offset": 6113472,
+   "bytes": 37824,
+   "aux0": 37824,
+   "aux1": 0
+  },
+  {
+   "name": "logits_gold",
+   "id": 10,
+   "layer": 0,
+   "stage": 0,
+   "offset": 6151296,
+   "bytes": 1000,
+   "aux0": 1000,
+   "aux1": 0
+  }
+ ],
+ "gemms": [
+  {
+   "file": "FRONT/wpe.memh",
+   "npass": 12,
+   "nblocks": 3,
+   "rows": 4608
+  },
+  {
+   "file": "L00/wk.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L00/wv.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L00/wq.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L00/wo.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L00/w1.memh",
+   "npass": 3,
+   "nblocks": 12,
+   "rows": 4608
+  },
+  {
+   "file": "L00/w2.memh",
+   "npass": 12,
+   "nblocks": 3,
+   "rows": 4608
+  },
+  {
+   "file": "L01/wk.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L01/wv.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L01/wq.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L01/wo.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L01/w1.memh",
+   "npass": 3,
+   "nblocks": 12,
+   "rows": 4608
+  },
+  {
+   "file": "L01/w2.memh",
+   "npass": 12,
+   "nblocks": 3,
+   "rows": 4608
+  },
+  {
+   "file": "L02/wk.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L02/wv.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L02/wq.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L02/wo.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L02/w1.memh",
+   "npass": 3,
+   "nblocks": 12,
+   "rows": 4608
+  },
+  {
+   "file": "L02/w2.memh",
+   "npass": 12,
+   "nblocks": 3,
+   "rows": 4608
+  },
+  {
+   "file": "L03/wk.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L03/wv.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L03/wq.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L03/wo.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L03/w1.memh",
+   "npass": 3,
+   "nblocks": 12,
+   "rows": 4608
+  },
+  {
+   "file": "L03/w2.memh",
+   "npass": 12,
+   "nblocks": 3,
+   "rows": 4608
+  },
+  {
+   "file": "L04/wk.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L04/wv.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L04/wq.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L04/wo.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L04/w1.memh",
+   "npass": 3,
+   "nblocks": 12,
+   "rows": 4608
+  },
+  {
+   "file": "L04/w2.memh",
+   "npass": 12,
+   "nblocks": 3,
+   "rows": 4608
+  },
+  {
+   "file": "L05/wk.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L05/wv.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L05/wq.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L05/wo.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L05/w1.memh",
+   "npass": 3,
+   "nblocks": 12,
+   "rows": 4608
+  },
+  {
+   "file": "L05/w2.memh",
+   "npass": 12,
+   "nblocks": 3,
+   "rows": 4608
+  },
+  {
+   "file": "L06/wk.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L06/wv.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L06/wq.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L06/wo.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L06/w1.memh",
+   "npass": 3,
+   "nblocks": 12,
+   "rows": 4608
+  },
+  {
+   "file": "L06/w2.memh",
+   "npass": 12,
+   "nblocks": 3,
+   "rows": 4608
+  },
+  {
+   "file": "L07/wk.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L07/wv.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L07/wq.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L07/wo.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L07/w1.memh",
+   "npass": 3,
+   "nblocks": 12,
+   "rows": 4608
+  },
+  {
+   "file": "L07/w2.memh",
+   "npass": 12,
+   "nblocks": 3,
+   "rows": 4608
+  },
+  {
+   "file": "L08/wk.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L08/wv.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L08/wq.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L08/wo.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L08/w1.memh",
+   "npass": 3,
+   "nblocks": 12,
+   "rows": 4608
+  },
+  {
+   "file": "L08/w2.memh",
+   "npass": 12,
+   "nblocks": 3,
+   "rows": 4608
+  },
+  {
+   "file": "L09/wk.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L09/wv.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L09/wq.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L09/wo.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L09/w1.memh",
+   "npass": 3,
+   "nblocks": 12,
+   "rows": 4608
+  },
+  {
+   "file": "L09/w2.memh",
+   "npass": 12,
+   "nblocks": 3,
+   "rows": 4608
+  },
+  {
+   "file": "L10/wk.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L10/wv.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L10/wq.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L10/wo.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L10/w1.memh",
+   "npass": 3,
+   "nblocks": 12,
+   "rows": 4608
+  },
+  {
+   "file": "L10/w2.memh",
+   "npass": 12,
+   "nblocks": 3,
+   "rows": 4608
+  },
+  {
+   "file": "L11/wk.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L11/wv.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L11/wq.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L11/wo.memh",
+   "npass": 3,
+   "nblocks": 3,
+   "rows": 1152
+  },
+  {
+   "file": "L11/w1.memh",
+   "npass": 3,
+   "nblocks": 12,
+   "rows": 4608
+  },
+  {
+   "file": "L11/w2.memh",
+   "npass": 12,
+   "nblocks": 3,
+   "rows": 4608
+  },
+  {
+   "file": "BACK/whead.memh",
+   "npass": 3,
+   "nblocks": 16,
+   "rows": 6144
+  }
+ ],
+ "total_bytes": 6152320,
+ "kv_plane_bytes": 37824,
+ "attn_rows_per_head": 1024,
+ "y_bytes": 37824
+}

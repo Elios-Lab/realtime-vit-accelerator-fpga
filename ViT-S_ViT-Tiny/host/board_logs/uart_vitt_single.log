@@ -1,0 +1,84 @@
+Zynq MP First Stage Boot Loader 
+Release 2024.1   Nov 25 2026  -  10:03:48
+PMU-FW is not running, certain applications may not be supported.
+
+============== ViT-Tiny rtl_deit C=2 (mode A: PS K/V re-org) on ZCU102 ==============
+image        : 0:/vitt/vitt.img, 6152320 bytes
+run          : 12 layers, 24 K/V planes captured, 115 control blobs
+cycles       : 804196 (engine, CSR 0x14)
+engine time  : 4.021 ms at the deployed clock
+wall time    : 4.021 ms start -> done (includes the PS re-organization waits)
+A53 cores    : 4 working the re-org (SMP start code 3)
+A53 re-org   : 1.191 ms total over 12 layers, max layer 0.104 ms
+status       : 0x1 (underrun 0, late LN constants 0)
+output check : x 0 mismatches / 37824; logits 0 mismatches / 1000; predicted class 301
+per layer    : 66799 64922 65841 65646 64488 65613 65778 65163 65289 64719 65856 cycles (FC2 to FC2)
+RESULT       : PASS (bit-exact x + logits)
+====================================================================================
+
+power: configuring 18 rail monitors, idle baseline...
+i2c census (mux 0x75 ch / addr : mfr die bus-mV shunt-raw):
+  ch0 0x40 : 0x5449 0x2260   850 mV   2536
+  ch0 0x41 : 0x5449 0x2260   847 mV    602
+  ch0 0x42 : 0x5449 0x2260  1813 mV     20
+  ch0 0x43 : 0x5449 0x2260  1196 mV     82
+  ch0 0x44 : 0x5449 0x2260   848 mV    185
+  ch0 0x45 : 0x5449 0x2260  1816 mV     31
+  ch0 0x46 : 0x5449 0x2260  1192 mV    340
+  ch0 0x47 : 0x5449 0x2260  1795 mV      1
+  ch0 0x4A : 0x5449 0x2260  1807 mV     -1
+  ch0 0x4B : 0x5449 0x2260  1812 mV     47
+  ch1 0x40 : 0x5449 0x2260   845 mV   5729
+  ch1 0x41 : 0x5449 0x2260   848 mV     56
+  ch1 0x43 : 0x5449 0x2260  1198 mV     18
+  ch1 0x44 : 0x5449 0x2260  3297 mV     17
+  ch1 0x45 : 0x5449 0x2260  1798 mV      0
+  ch1 0x46 : 0x5449 0x2260   900 mV     20
+  ch1 0x47 : 0x5449 0x2260  1196 mV     33
+pmbus census (mux ch2 / addr : VOUT mV, IOUT mA):
+  ch2 0x0A :   849 mV   1300 mA
+  ch2 0x0B :   849 mV    325 mA
+  ch2 0x10 :  1800 mV      8 mA
+  ch2 0x13 :   849 mV   7703 mA
+  ch2 0x14 :   850 mV    -44 mA
+  ch2 0x15 :  1800 mV    167 mA
+  ch2 0x16 :  1200 mV     15 mA
+  ch2 0x17 :  3300 mV    -12 mA
+  ch2 0x18 :  1800 mV    -54 mA
+  ch2 0x1A :  3299 mV    416 mA
+  ch2 0x1B :  5000 mV    -45 mA
+  ch2 0x72 : 131000 mV    500 mA
+  ch2 0x73 : 191000 mV    500 mA
+power: warm-up runs...
+power: 108 back-to-back inferences...
+
+================ board power (INA226 x 17 + VCCAUX* from its MAX15303 PMBus telemetry), mode A ================
+rail          |        idle (engine stopped)    |  running (raw average over the loop)
+PL VCCINT    |  845 mV   7186 mA   6072 mW |  845 mV   7885 mA   6662 mW
+PL VCCBRAM   |  847 mV     28 mA     23 mW |  847 mV     33 mA     28 mW
+PL VCCAUX*   | 1799 mV    167 mA    300 mW | 1799 mV    167 mA    301 mW
+PL VCC1V2    | 1198 mV      9 mA     10 mW | 1198 mV      9 mA     10 mW
+PL VCC3V3    | 3296 mV      7 mA     23 mW | 3297 mV      7 mA     23 mW
+PL VADJ_FMC  | 1798 mV      0 mA      0 mW | 1800 mV      0 mA      0 mW
+PL MGTAVCC   |  899 mV      9 mA      8 mW |  900 mV     10 mA      9 mW
+PL MGTAVTT   | 1197 mV     16 mA     19 mW | 1197 mV     16 mA     19 mW
+PS VCCPSINTFP |  850 mV   1271 mA   1080 mW |  850 mV   1352 mA   1149 mW
+PS VCCPSINTLP |  847 mV    301 mA    254 mW |  847 mV    301 mA    254 mW
+PS VCCPSAUX  | 1812 mV      9 mA     16 mW | 1812 mV      9 mA     16 mW
+PS VCCPSPLL  | 1196 mV     40 mA     48 mW | 1196 mV     40 mA     48 mW
+PS VCCPSDDR  |  847 mV     92 mA     77 mW |  847 mV     92 mA     77 mW
+PS VCCOPS    | 1816 mV     15 mA     27 mW | 1816 mV     15 mA     27 mW
+PS VCCOPS3   | 1191 mV    169 mA    201 mW | 1189 mV    204 mA    242 mW
+PS DDRPLL    | 1795 mV      1 mA      1 mW | 1795 mV      1 mA      1 mW
+PS MGTRAVCC  | 1807 mV      0 mA      0 mW | 1807 mV      0 mA      0 mW
+PS MGTRAVTT  | 1812 mV     23 mA     41 mW | 1813 mV     23 mA     41 mW
+RAILS idle     : PL 6455 mW | PS 1745 mW | board-rails 8200 mW
+RAILS running  : PL 7052 mW | PS 1855 mW | board-rails 8907 mW  (raw loop average: engine + A53 re-org + readout)
+------------------------------------------------------------
+runs         : 108 back-to-back, cycles 799210..804030, status OR 0x1
+re-verified  : x+logit mismatches 0 (first rerun), 0 (last run)
+engine duty  : 61.1 % (engine cycles / wall time); mean wall per inference 4007 us
+idle         : PL 6.455 W  (VCCINT 6.072 W)  PS 1.745 W  total 8.200 W
+running      : PL 7.052 W  (VCCINT 6.662 W)  PS 1.855 W  total 8.907 W
+engine time  : 4.021 ms per inference (cycles / f); energy per inference at the raw running power: 35 mJ
+============================================================

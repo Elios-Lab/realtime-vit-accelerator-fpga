@@ -1,0 +1,5 @@
+# store every file byte for byte (test vectors and logs are compared by checksum)
+* -text
+*.img binary
+*.pt binary
+*.safetensors binary

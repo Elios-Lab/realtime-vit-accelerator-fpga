@@ -1,0 +1,152 @@
+=== ttyUSB0 opened 2026-11-10 13:18:06 ===
+Zynq MP First Stage Boot Loader 
+Release 2024.1   Nov 10 2026  -  11:46:43
+PMU-FW is not running, certain applications may not be supported.
+
+============== ViT-B engine_e C=2 (mode A: PS K/V re-org) on ZCU102 ==============
+image        : 0:/vite/vite_c2.img, 87776128 bytes
+run          : 12 layers, 24 K/V planes captured, 115 control blobs
+cycles       : 5766524 (engine, CSR 0x14)
+engine time  : 28.835 ms at the deployed clock
+wall time    : 28.836 ms start -> done (includes the PS re-organization waits)
+A53 cores    : 4 working the re-org (SMP start code 3)
+A53 re-org   : 3.679 ms total over 12 layers, max layer 0.312 ms
+status       : 0x1 (underrun 0, late LN constants 0)
+output check : x 0 mismatches / 151296; logits 0 mismatches / 1000; predicted class 1
+per layer    : 391224 474721 473878 473886 473469 474297 474655 474518 474642 474691 474203 cycles (FC2 to FC2)
+RESULT       : PASS (bit-exact x + logits)
+====================================================================================
+
+power: configuring 18 rail monitors, idle baseline...
+i2c census (mux 0x75 ch / addr : mfr die bus-mV shunt-raw):
+  ch0 0x40 : 0x5449 0x2260   850 mV   2553
+  ch0 0x41 : 0x5449 0x2260   847 mV    604
+  ch0 0x42 : 0x5449 0x2260  1811 mV     19
+  ch0 0x43 : 0x5449 0x2260  1197 mV     81
+  ch0 0x44 : 0x5449 0x2260   847 mV    184
+  ch0 0x45 : 0x5449 0x2260  1815 mV     31
+  ch0 0x46 : 0x5449 0x2260  1190 mV    339
+  ch0 0x47 : 0x5449 0x2260  1795 mV      3
+  ch0 0x4A : 0x5449 0x2260  1806 mV     -1
+  ch0 0x4B : 0x5449 0x2260  1813 mV     48
+  ch1 0x40 : 0x5449 0x2260   846 mV   5735
+  ch1 0x41 : 0x5449 0x2260   848 mV     60
+  ch1 0x43 : 0x5449 0x2260  1200 mV     18
+  ch1 0x44 : 0x5449 0x2260  3296 mV     16
+  ch1 0x45 : 0x5449 0x2260  1798 mV      0
+  ch1 0x46 : 0x5449 0x2260   900 mV     20
+  ch1 0x47 : 0x5449 0x2260  1196 mV     35
+pmbus census (mux ch2 / addr : VOUT mV, IOUT mA):
+  ch2 0x0A :   850 mV   1125 mA
+  ch2 0x0B :   849 mV    326 mA
+  ch2 0x10 :  1799 mV     26 mA
+  ch2 0x13 :   850 mV   7164 mA
+  ch2 0x14 :   850 mV    -44 mA
+  ch2 0x15 :  1799 mV    165 mA
+  ch2 0x16 :  1200 mV     14 mA
+  ch2 0x17 :  3300 mV      4 mA
+  ch2 0x18 :  1799 mV    -27 mA
+  ch2 0x1A :  3300 mV    333 mA
+  ch2 0x1B :  4999 mV    -54 mA
+  ch2 0x72 : 131000 mV    500 mA
+  ch2 0x73 : 191000 mV    500 mA
+power: warm-up runs...
+power: 108 back-to-back inferences...
+
+================ board power (INA226 x 17 + VCCAUX* from its MAX15303 PMBus telemetry), mode A ================
+rail          |        idle (engine stopped)    |  running (raw average over the loop)
+PL VCCINT    |  845 mV   7192 mA   6076 mW |  845 mV   9769 mA   8259 mW
+PL VCCBRAM   |  847 mV     30 mA     25 mW |  847 mV     51 mA     43 mW
+PL VCCAUX*   | 1799 mV    162 mA    291 mW | 1799 mV    163 mA    294 mW
+PL VCC1V2    | 1198 mV      9 mA     10 mW | 1198 mV      9 mA     10 mW
+PL VCC3V3    | 3296 mV      7 mA     23 mW | 3297 mV      7 mA     23 mW
+PL VADJ_FMC  | 1798 mV      0 mA      0 mW | 1800 mV      0 mA      0 mW
+PL MGTAVCC   |  900 mV     10 mA      9 mW |  900 mV     10 mA      9 mW
+PL MGTAVTT   | 1197 mV     16 mA     19 mW | 1197 mV     17 mA     20 mW
+PS VCCPSINTFP |  850 mV   1276 mA   1084 mW |  850 mV   1451 mA   1233 mW
+PS VCCPSINTLP |  847 mV    302 mA    255 mW |  847 mV    303 mA    256 mW
+PS VCCPSAUX  | 1812 mV      9 mA     16 mW | 1812 mV      9 mA     16 mW
+PS VCCPSPLL  | 1196 mV     41 mA     49 mW | 1196 mV     41 mA     49 mW
+PS VCCPSDDR  |  847 mV     91 mA     77 mW |  847 mV     91 mA     77 mW
+PS VCCOPS    | 1816 mV     15 mA     27 mW | 1816 mV     15 mA     27 mW
+PS VCCOPS3   | 1191 mV    169 mA    201 mW | 1185 mV    301 mA    356 mW
+PS DDRPLL    | 1795 mV      1 mA      1 mW | 1795 mV      1 mA      1 mW
+PS MGTRAVCC  | 1807 mV      0 mA      0 mW | 1807 mV      0 mA      0 mW
+PS MGTRAVTT  | 1812 mV     23 mA     41 mW | 1812 mV     23 mA     41 mW
+RAILS idle     : PL 6453 mW | PS 1751 mW | board-rails 8204 mW
+RAILS running  : PL 8658 mW | PS 2056 mW | board-rails 10714 mW  (raw loop average: preamble + engine + A53 re-org + rail read)
+------------------------------------------------------------
+runs         : 108 back-to-back, cycles 5759797..5773207, status OR 0x1
+re-verified  : x+logit mismatches 0 (first rerun), 0 (last run)
+engine duty  : 91.7 % (engine cycles / wall time); mean wall per inference 28842 us
+idle         : PL 6.453 W  (VCCINT 6.076 W)  PS 1.751 W  total 8.204 W
+running      : PL 8.658 W  (VCCINT 8.259 W)  PS 2.056 W  total 10.714 W
+engine time  : 28.835 ms per inference (cycles / f); energy per inference at the raw running power: 309 mJ
+============================================================
+
+powerC 7a: 108-run loop with phase timers...
+7a loop      : 108 runs, last-run x+logit mismatches 0, rails without reading 0
+7a per run   : loop period 31.454 ms = preamble (pl_reset+prep_run) 1.191 ms + run_once 28.843 ms + rail read 1.417 ms
+7a run_once  : inference wall (start->done) 28.840 ms, pre-start pushes + drain 0.003 ms, engine time (cycles/f) 28.840 ms
+7a duty      : 916 permille (engine time / loop wall)
+7a power     : loop average 11.014 W; energy per loop period 346 mJ; loop power x inference wall 317 mJ
+powerC 7c: preamble-only loop (pl_reset + prep_run, no start)...
+7c preamble  : mean 1.191 ms over 2160 preambles; rails without reading 0
+7c power     : preamble-only total 8.220 W  (PL 6.441 W, PS 1.779 W)
+powerC 7b scheme 1: 9-ms windows at layers 0 4 8, 324 runs...
+7b s1 check  : last-run x+logit mismatches 0, status OR 0x1, mean wall 29.050 ms (perturbation vs 7a = I2C trigger on core 0)
+7b s1 class 0 (layer 0): trigger at 0.667 ms mean, 0.675 ms max after start
+7b s1 class 1 (layer 4): trigger at 9.776 ms mean, 9.800 ms max after start
+7b s1 class 2 (layer 8): trigger at 19.267 ms mean, 19.287 ms max after start
+rail          | mW per class (valid/discarded) | mean
+PL VCCINT    |   8114 (6/0)   8506 (6/0)   8333 (6/0) |   8317
+PL VCCBRAM   |     48 (6/0)     48 (6/0)     48 (6/0) |     48
+PL VCCAUX*   |    296 (6/0)    292 (6/0)    290 (6/0) |    292
+PL VCC1V2    |     10 (6/0)     10 (6/0)     10 (6/0) |     10
+PL VCC3V3    |     24 (6/0)     23 (6/0)     24 (6/0) |     23
+PL VADJ_FMC  |      0 (6/0)      0 (6/0)      0 (6/0) |      0
+PL MGTAVCC   |     10 (6/0)     10 (6/0)     10 (6/0) |     10
+PL MGTAVTT   |     19 (6/0)     19 (6/0)     19 (6/0) |     19
+PS VCCPSINTFP |   1344 (6/0)   1347 (6/0)   1348 (6/0) |   1346
+PS VCCPSINTLP |    258 (6/0)    258 (6/0)    258 (6/0) |    258
+PS VCCPSAUX  |     16 (6/0)     16 (6/0)     16 (6/0) |     16
+PS VCCPSPLL  |     49 (6/0)     49 (6/0)     49 (6/0) |     49
+PS VCCPSDDR  |     77 (6/0)     77 (6/0)     77 (6/0) |     77
+PS VCCOPS    |     27 (6/0)     28 (6/0)     27 (6/0) |     27
+PS VCCOPS3   |    365 (6/0)    359 (6/0)    359 (6/0) |    361
+PS DDRPLL    |      0 (6/0)      0 (6/0)      0 (6/0) |      0
+PS MGTRAVCC  |      0 (6/0)      0 (6/0)      0 (6/0) |      0
+PS MGTRAVTT  |     41 (6/0)     41 (6/0)     41 (6/0) |     41
+7b power     : inference window 10.894 W  (PL 8.719 W, PS 2.175 W); discarded windows 0; rails without valid window 0
+7b energy    : inference window power x mean wall = 316 mJ
+powerC 7b scheme 2: 5-ms windows at layers 0 2 4 6 8 9, 324 runs...
+7b s2 check  : last-run x+logit mismatches 0, status OR 0x1, mean wall 28.991 ms (perturbation vs 7a = I2C trigger on core 0)
+7b s2 class 0 (layer 0): trigger at 0.667 ms mean, 0.675 ms max after start
+7b s2 class 1 (layer 2): trigger at 5.029 ms mean, 5.045 ms max after start
+7b s2 class 2 (layer 4): trigger at 9.775 ms mean, 9.794 ms max after start
+7b s2 class 3 (layer 6): trigger at 14.521 ms mean, 14.544 ms max after start
+7b s2 class 4 (layer 8): trigger at 19.269 ms mean, 19.288 ms max after start
+7b s2 class 5 (layer 9): trigger at 21.641 ms mean, 21.668 ms max after start
+rail          | mW per class (valid/discarded) | mean
+PL VCCINT    |   9177 (3/0)  10291 (3/0)  10294 (3/0)  10338 (3/0)  10099 (3/0)  10051 (3/0) |  10041
+PL VCCBRAM   |     55 (3/0)     55 (3/0)     54 (3/0)     55 (3/0)     55 (3/0)     55 (3/0) |     54
+PL VCCAUX*   |    292 (3/0)    295 (3/0)    295 (3/0)    299 (3/0)    297 (3/0)    293 (3/0) |    295
+PL VCC1V2    |     10 (3/0)     10 (3/0)     10 (3/0)     10 (3/0)     10 (3/0)     10 (3/0) |     10
+PL VCC3V3    |     25 (3/0)     26 (3/0)     26 (3/0)     21 (3/0)     23 (3/0)     25 (3/0) |     24
+PL VADJ_FMC  |      0 (3/0)      0 (3/0)      0 (3/0)      0 (3/0)      0 (3/0)      0 (3/0) |      0
+PL MGTAVCC   |     12 (3/0)     12 (3/0)     11 (3/0)     11 (3/0)     11 (3/0)     12 (3/0) |     11
+PL MGTAVTT   |     20 (3/0)     20 (3/0)     20 (3/0)     19 (3/0)     19 (3/0)     20 (3/0) |     19
+PS VCCPSINTFP |   1357 (3/0)   1363 (3/0)   1363 (3/0)   1364 (3/0)   1366 (3/0)   1366 (3/0) |   1363
+PS VCCPSINTLP |    259 (3/0)    259 (3/0)    260 (3/0)    260 (3/0)    260 (3/0)    260 (3/0) |    259
+PS VCCPSAUX  |     17 (3/0)     16 (3/0)     16 (3/0)     16 (3/0)     16 (3/0)     16 (3/0) |     16
+PS VCCPSPLL  |     49 (3/0)     49 (3/0)     49 (3/0)     49 (3/0)     49 (3/0)     49 (3/0) |     49
+PS VCCPSDDR  |     77 (3/0)     77 (3/0)     77 (3/0)     77 (3/0)     77 (3/0)     77 (3/0) |     77
+PS VCCOPS    |     28 (3/0)     27 (3/0)     28 (3/0)     28 (3/0)     29 (3/0)     29 (3/0) |     28
+PS VCCOPS3   |    431 (3/0)    407 (3/0)    406 (3/0)    407 (3/0)    405 (3/0)    405 (3/0) |    410
+PS DDRPLL    |      1 (3/0)      2 (3/0)      1 (3/0)      0 (3/0)      1 (3/0)      0 (3/0) |      0
+PS MGTRAVCC  |      0 (3/0)      0 (3/0)      0 (3/0)      0 (3/0)      0 (3/0)      0 (3/0) |      0
+PS MGTRAVTT  |     41 (3/0)     41 (3/0)     42 (3/0)     43 (3/0)     41 (3/0)     42 (3/0) |     41
+7b power     : inference window 12.697 W  (PL 10.454 W, PS 2.243 W); discarded windows 0; rails without valid window 0
+7b energy    : inference window power x mean wall = 368 mJ
+powerC       : DONE
+============================================================

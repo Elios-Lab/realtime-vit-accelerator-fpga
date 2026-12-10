@@ -1,0 +1,2 @@
+12de52a87d4e114b5b54ed0105771755  BOOT.BIN
+f768bc31bdfeb2b3fee633f2fe0e3202  vite/vite_c2.img
