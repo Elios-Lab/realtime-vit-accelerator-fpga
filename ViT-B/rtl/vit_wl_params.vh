@@ -7,7 +7,7 @@
 `define VIT_WL_PARAMS_VH
 
 // ---- Deployed configuration --------------------------------------------------
-//  The settings of the ViT-B bitstream measured on the ZCU102 (Table V):
+//  The settings of the ViT-B bitstream measured on the ZCU102 (Table VI):
 //  ViT-B shape (197 tokens, D 768, 12 heads, DFF 3072, below), two WLCU
 //  columns (WL_C 2, below), one weight-word copy per WLCU, pipelined weight
 //  chain, and the four DSP-reduction switches. Simulation and synthesis

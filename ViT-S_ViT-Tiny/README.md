@@ -1,4 +1,4 @@
-# ViT-S and ViT-Tiny on the ZCU102 (Table V, rows "This work, ViT-S" and "This work, ViT-Tiny")
+# ViT-S and ViT-Tiny on the ZCU102 (Table VI, rows "This work, ViT-S" and "This work, ViT-Tiny")
 
 One design for both models. It is the ViT-B accelerator of `../ViT-B/` with six files changed so that the
 embedding width can be smaller than 768: the patch embedding (input width 768, output width D), the LayerNorm

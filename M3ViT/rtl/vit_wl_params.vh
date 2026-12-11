@@ -7,7 +7,7 @@
 `define VIT_WL_PARAMS_VH
 
 // ---- Deployed configuration --------------------------------------------------
-//  The settings of the design measured on the ZCU102 (Table V): two WLCU
+//  The settings of the design measured on the ZCU102 (Table VI): two WLCU
 //  columns (WL_C 2, below) and the four DSP-reduction switches. M3ViT encoder
 //  shape: ViT-Tiny widths (D 192, 3 heads, DFF 768) and 129 tokens (128 x 256
 //  input). The simulation needs no -d defines.

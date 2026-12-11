@@ -6,7 +6,7 @@ Source code, test benches and board programs for the article
 "From Design-Time Evaluation to Hardware Deployment: A Real-Time Weight-Loop Vision Transformer Accelerator for
 Edge Inference".
 
-Each folder holds one design and everything needed to reproduce the numbers that Table V of the article reports
+Each folder holds one design and everything needed to reproduce the numbers that Table VI of the article reports
 for it.
 
 | Folder | Design |
@@ -20,7 +20,7 @@ the integer reference model.
 
 ## Results
 
-Measured on the ZCU102 board (Table V of the article). The latency is end to end for one image, and the power is
+Measured on the ZCU102 board (Table VI of the article). The latency is end to end for one image, and the power is
 the sum of the 18 supply rails of the board while the accelerator runs.
 
 | Model | Precision | Clock (MHz) | Latency (ms) | Throughput (GOP/s) | Power (W) | Energy (mJ/image) | Efficiency (GOP/s/W) |

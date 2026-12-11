@@ -1,4 +1,4 @@
-# M3ViT encoder on the ZCU102 (Table V, row "This work, M3ViT")
+# M3ViT encoder on the ZCU102 (Table VI, row "This work, M3ViT")
 
 The encoder of M3ViT (Edge-MoE), a mixture-of-experts vision transformer: 129 tokens per 128 x 256 input image
 (128 patches of 16 x 16 pixels and one class token), embedding width 192, 3 heads, 12 layers, 6 of them

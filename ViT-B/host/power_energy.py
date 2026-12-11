@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Energy figures of Sec. VI-C (Table IV, Table V) from the two ZCU102 board logs.
+"""Energy figures of Sec. VI-C (Table V, Table VI) from the two ZCU102 board logs.
 
 Usage:
     python3 power_energy.py [POWER_LOG] [POWER_C_LOG]

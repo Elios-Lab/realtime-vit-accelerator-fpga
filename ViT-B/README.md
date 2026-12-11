@@ -1,4 +1,4 @@
-# ViT-B accelerator on the ZCU102 (Table V, row "This work, ViT-B")
+# ViT-B accelerator on the ZCU102 (Table VI, row "This work, ViT-B")
 
 One design. Every ViT-B number of the article for the deployed accelerator comes from the code in `rtl/`, with the
 configuration fixed in `rtl/vit_wl_params.vh`. No compile switches have to be chosen.
@@ -8,8 +8,8 @@ configuration fixed in `rtl/vit_wl_params.vh`. No compile switches have to be ch
 | `rtl/` | the accelerator (Verilog) | |
 | `golden/` | the integer reference model that produces the expected outputs and the test vectors | |
 | `sim/` | `run_sim.sh`, the system-level simulation of the design, fed the SD-card memory image | 12 layers and logits bit-exact, 5,601,281 cycles (28.01 ms at 199.98 MHz) |
-| `sim/` | `run_chain.sh` and `run_dsp_cascade.sh`, further tests of the same design | Table III |
-| `vivado/` | `run_build.sh` builds the complete system (PS, DMA engines, accelerator) and the bitstream | 200 MHz, 2,182 DSP blocks (Table II) |
+| `sim/` | `run_chain.sh` and `run_dsp_cascade.sh`, further tests of the same design | Table IV |
+| `vivado/` | `run_build.sh` builds the complete system (PS, DMA engines, accelerator) and the bitstream | 200 MHz, 2,182 DSP blocks (Table III) |
 | `host/` | the board programs (A53, bare metal), the UART logs of the board runs, `power_energy.py` | 28.87 ms, 11.27 W, 325 mJ, 108.0 GOP/s/W |
 
 ## Requirements
@@ -124,7 +124,7 @@ It recomputes the power and energy values of the article (11.27 W, 325 mJ, 108.0
 |---|---|---|
 | `bash sim/run_chain.sh deployed` | the engine alone, 12 layers, continuous weight stream | 12/12 bit-exact, 5,528,098 cycles |
 | `bash sim/run_chain.sh deployed_gaps` | the same with pauses injected into the weight stream (test bench only) | 12/12 bit-exact, 5,853,353 cycles (+5.9 %) |
-| `bash sim/run_chain.sh trace_L00`, `trace_L11` | per-stage cycles of the first and the last layer (Table III) | bit-exact; patch embedding 28,728, final LayerNorm 318, classifier 34,324 cycles |
+| `bash sim/run_chain.sh trace_L00`, `trace_L11` | per-stage cycles of the first and the last layer (Table IV) | bit-exact; patch embedding 28,728, final LayerNorm 318, classifier 34,324 cycles |
 | `bash sim/run_dsp_cascade.sh` | the eight-DSP cascade: DSP48E2 primitive vs behavioural model vs exact dot products | 0 mismatches, PASS |
 
 The simulations use the behavioural model of the DSP cascade. The Vivado build instantiates the DSP48E2

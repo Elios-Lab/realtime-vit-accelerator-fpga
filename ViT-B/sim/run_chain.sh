@@ -5,8 +5,8 @@
 #     deployed       continuous weight stream                                             expect 5,528,098 cycles
 #     deployed_gaps  pauses injected into the weight stream (WS_GAPS, test bench only); the weight admission
 #                    control keeps every layer bit-exact
-#     trace_L00      layer 0 with the patch embedding, per-stage cycle trace (Table III)
-#     trace_L11      layer 11 with the final LayerNorm and the classifier (Table III)
+#     trace_L00      layer 0 with the patch embedding, per-stage cycle trace (Table IV)
+#     trace_L11      layer 11 with the final LayerNorm and the classifier (Table IV)
 #   Pass = "Y: 0 mismatches" for every layer + the TOTAL CYCLES line. Output: sim/out/chain_<CONFIG>/
 set -e
 CFG=${1:?usage: run_chain.sh deployed|deployed_gaps|trace_L00|trace_L11}
