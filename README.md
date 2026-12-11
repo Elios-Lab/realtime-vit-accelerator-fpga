@@ -1,5 +1,7 @@
 # A Real-Time Weight-Loop Vision Transformer Accelerator on the ZCU102
 
+![Graphical abstract: ViT-B inference from image to class, the design-time assumptions and the deployed design, the hardware deployment on the ZCU102, and the on-board results (28.87 ms per image, 108.0 GOP/s/W, bit-exact on 1,000 images)](docs/graphical_abstract.png)
+
 Source code, test benches and board programs for the article
 "From Design-Time Evaluation to Hardware Deployment: A Real-Time Weight-Loop Vision Transformer Accelerator for
 Edge Inference".
